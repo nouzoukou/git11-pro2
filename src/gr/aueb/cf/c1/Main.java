@@ -1,4 +1,4 @@
-package gr.aueb.cf;
+package gr.aueb.cf.c1;
 
 public class Main {
     public static void main(String[] args) {
@@ -6,5 +6,8 @@ public class Main {
         int b = 10;
         int sum = 0;
 
+    }
+    public static int sum(int a, int b){
+        return a + b;
     }
 }
